@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+health_log.csv
+.venv/
+.DS_Store

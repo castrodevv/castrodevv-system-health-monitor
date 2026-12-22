@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>System Health Report</title>
+<style>
+ body{font:16px/1.5 system-ui,sans-serif;max-width:760px;margin:auto;padding:20px;background:#f4f7f7;color:#173039}
+ section{background:#fff;border:1px solid #d5dfe0;border-radius:10px;padding:14px 18px;margin:14px 0}
+ .chart{width:100%} .bar{background:#e3eaea;height:16px;border-radius:8px;overflow:hidden} .bar div{height:100%}
+ table{width:100%;border-collapse:collapse} td,th{text-align:left;padding:6px;border-bottom:1px solid #e3eaea}
+ .ok{color:#1b7f55;font-weight:700} .bad{color:#c0392b;font-weight:700}
+</style></head><body>
+<h1>System Health Report</h1>
+<p>Darwin &middot; 2026-12-22 10:19 &middot; 12 samples &middot; <b>ALL CLEAR</b></p>
+<section><h2>CPU usage</h2><svg viewBox="-5 -5 530 150" class="chart"><line x1="0" y1="21.0" x2="520" y2="21.0" stroke="#c0392b" stroke-dasharray="5 4"/><polyline points="0.0,135.7 47.3,132.2 94.5,124.3 141.8,129.5 189.1,122.1 236.4,120.0 283.6,117.3 330.9,125.7 378.2,123.1 425.5,116.2 472.7,119.0 520.0,130.2" fill="none" stroke="#e4572e" stroke-width="3"/></svg>
+<p>Average 11%. Red dashes mark the 85% limit.</p></section>
+<section><h2>Memory usage</h2><svg viewBox="-5 -5 530 150" class="chart"><line x1="0" y1="21.0" x2="520" y2="21.0" stroke="#c0392b" stroke-dasharray="5 4"/><polyline points="0.0,26.7 47.3,26.6 94.5,26.6 141.8,26.5 189.1,25.5 236.4,25.3 283.6,24.8 330.9,24.9 378.2,25.3 425.5,25.3 472.7,24.6 520.0,26.0" fill="none" stroke="#3a7bd5" stroke-width="3"/></svg>
+<p>Average 82%. Red dashes mark the 85% limit.</p></section>
+<section><h2>Disk space</h2><p>/ - 5.6% used, 340 GB free of 494 GB</p><div class="bar"><div style="width:5.6%;background:#2a9d8f"></div></div><p>/System/Volumes/VM - 0.9% used, 340 GB free of 494 GB</p><div class="bar"><div style="width:0.9%;background:#2a9d8f"></div></div><p>/System/Volumes/Preboot - 4.7% used, 340 GB free of 494 GB</p><div class="bar"><div style="width:4.7%;background:#2a9d8f"></div></div><p>/System/Volumes/Update - 0.3% used, 340 GB free of 494 GB</p><div class="bar"><div style="width:0.3%;background:#2a9d8f"></div></div><p>/System/Volumes/xarts - 1.2% used, 1 GB free of 1 GB</p><div class="bar"><div style="width:1.2%;background:#2a9d8f"></div></div><p>/System/Volumes/iSCPreboot - 1.1% used, 1 GB free of 1 GB</p><div class="bar"><div style="width:1.1%;background:#2a9d8f"></div></div><p>/System/Volumes/Hardware - 0.2% used, 1 GB free of 1 GB</p><div class="bar"><div style="width:0.2%;background:#2a9d8f"></div></div><p>/System/Volumes/Data - 24.4% used, 340 GB free of 494 GB</p><div class="bar"><div style="width:24.4%;background:#2a9d8f"></div></div><p>/System/Volumes/Update/SFR/mnt1 - 47.8% used, 3 GB free of 5 GB</p><div class="bar"><div style="width:47.8%;background:#2a9d8f"></div></div><p>/Volumes/Claude - 74.7% used, 0 GB free of 1 GB</p><div class="bar"><div style="width:74.7%;background:#2a9d8f"></div></div><p>/System/Volumes/Update/mnt1 - 5.6% used, 340 GB free of 494 GB</p><div class="bar"><div style="width:5.6%;background:#2a9d8f"></div></div></section>
+<section><h2>Network connectivity</h2><table><tr><th>Server</th><th>Status</th><th>Average response</th></tr><tr><td>Cloudflare DNS (1.1.1.1)</td><td class='ok'>UP</td><td>13 ms</td></tr><tr><td>Google DNS (8.8.8.8)</td><td class='ok'>UP</td><td>15 ms</td></tr></table></section>
+<section><h2>Incident log</h2><ul><li>No alerts. Everything stayed inside its limits.</li></ul></section>
+<p>Sample data from one run. Run the script yourself to see your own computer.</p>
+</body></html>
